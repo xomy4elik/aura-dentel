@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Услуги и цены — Аура Дентал</title>
+  <meta name="description" content="Стоимость и продолжительность стоматологических процедур в Аура Дентал. Поиск по названию услуги или симптому и выбор направления лечения.">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/data.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html"><svg width="36" height="38" viewBox="0 0 36 38" aria-hidden="true"><path fill="currentColor" d="M18 5C8-1 1 4 3 15c1 6 4 19 8 19 5 0 2-14 7-14s2 14 7 14c4 0 7-13 8-19C35 4 28-1 18 5Z"/><path fill="white" d="m23 6 1.6 4.4L29 12l-4.4 1.6L23 18l-1.6-4.4L17 12l4.4-1.6Z"/></svg>Аура<span>Дентал</span></a>
+      <nav data-nav id="main-nav" aria-label="Основное меню">
+        <a href="index.html">Главная</a>
+        <a href="services.html">Услуги и цены</a>
+        <a href="doctors.html">Врачи</a>
+        <a href="cases.html">Работы и акции</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <div class="actions contacts">
+        <a href="tel:+79000000000">+7 900 000 00 00</a>
+        <a href="https://t.me/+79000000000" aria-label="Написать в Телеграм" title="Телеграм">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 11 21 3q2-1 1.5 1L19 20q-.3 1.6-2 .6l-6-4.5-3 3 .6-5L18 6.7 6.6 13.2 2 12q-1-.5 0-1Z"/></svg>
+        </a>
+        <a href="https://wa.me/79000000000" aria-label="Написать в Ватсап" title="Ватсап">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 21l1.2-5A9.3 9.3 0 1 1 8 20Z"/><path fill="currentColor" d="M7 7q1-1 2-.5l1.6 3-1.2 1.6q1 2.4 3.8 3.4l1.6-1.6 3 1.6q.4 3-3.1 3C10 17 4 10 7 7"/></svg>
+        </a>
+        <a href="https://web.max.ru/" data-max aria-haspopup="dialog" aria-controls="max-contact" aria-label="Связаться в Макс" title="Макс">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2 12a10 10 0 1 1 5 8.7L2 22l.8-5.8A12 12 0 0 1 2 12Zm5 0c0 3 2 5.5 5 5.5s5.5-2.5 5.5-5.5S15 6.5 12 6.5 7 9 7 12Z"/></svg>
+        </a>
+      </div>
+      <button type="button" class="btn" data-book>Записаться</button>
+      <button type="button" data-burger aria-controls="main-nav" aria-expanded="false" aria-label="Открыть меню"></button>
+    </div>
+  </header>
+  <main class="container section stack">
+    <h1>Услуги и цены</h1>
+    <p>Выберите направление или опишите, что вас беспокоит. Точную стоимость и план лечения врач согласует с вами после осмотра.</p>
+    <section class="stack" aria-label="Каталог услуг">
+      <label>Поиск по процедуре или симптому
+        <input type="search" data-service-search placeholder="Например, кариес, болит зуб или скол" aria-controls="services-list">
+      </label>
+      <div class="actions filters" role="group" aria-label="Направление лечения">
+        <input type="hidden" data-service-filter value="">
+        <button type="button" class="btn" data-category value="" aria-pressed="true" aria-controls="services-list">Все</button>
+        <button type="button" class="btn" data-category value="Терапия" aria-pressed="false" aria-controls="services-list">Терапия</button>
+        <button type="button" class="btn" data-category value="Имплантация и хирургия" aria-pressed="false" aria-controls="services-list">Имплантация и хирургия</button>
+        <button type="button" class="btn" data-category value="Ортодонтия" aria-pressed="false" aria-controls="services-list">Ортодонтия</button>
+        <button type="button" class="btn" data-category value="Ортопедия" aria-pressed="false" aria-controls="services-list">Ортопедия</button>
+        <button type="button" class="btn" data-category value="Гигиена и отбеливание" aria-pressed="false" aria-controls="services-list">Гигиена и отбеливание</button>
+      </div>
+      <div id="services-list" data-services aria-live="polite"></div>
+      <noscript>Для просмотра каталога включите выполнение скриптов или уточните цены по телефону <a href="tel:+79000000000">+7 900 000 00 00</a>.</noscript>
+    </section>
+    <aside class="card" aria-label="Помощь с выбором">
+      <h2>Не знаете, к кому записаться?</h2>
+      <p>Расскажите администратору, что вас беспокоит. Он поможет выбрать специалиста для первого визита.</p>
+      <div class="actions">
+        <a class="btn" href="tel:+79000000000">+7 900 000 00 00</a>
+        <button type="button" class="btn secondary" data-book>Записаться на консультацию</button>
+      </div>
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <div class="container stack">
+      <div class="card-meta">
+        <a class="logo" href="index.html"><svg width="36" height="38" viewBox="0 0 36 38" aria-hidden="true"><path fill="currentColor" d="M18 5C8-1 1 4 3 15c1 6 4 19 8 19 5 0 2-14 7-14s2 14 7 14c4 0 7-13 8-19C35 4 28-1 18 5Z"/><path fill="white" d="m23 6 1.6 4.4L29 12l-4.4 1.6L23 18l-1.6-4.4L17 12l4.4-1.6Z"/></svg>Аура<span>Дентал</span></a>
+        <div class="actions contacts">
+        <a href="tel:+79000000000">+7 900 000 00 00</a>
+        <a href="https://t.me/+79000000000" aria-label="Написать в Телеграм" title="Телеграм">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 11 21 3q2-1 1.5 1L19 20q-.3 1.6-2 .6l-6-4.5-3 3 .6-5L18 6.7 6.6 13.2 2 12q-1-.5 0-1Z"/></svg>
+        </a>
+        <a href="https://wa.me/79000000000" aria-label="Написать в Ватсап" title="Ватсап">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 21l1.2-5A9.3 9.3 0 1 1 8 20Z"/><path fill="currentColor" d="M7 7q1-1 2-.5l1.6 3-1.2 1.6q1 2.4 3.8 3.4l1.6-1.6 3 1.6q.4 3-3.1 3C10 17 4 10 7 7"/></svg>
+        </a>
+        <a href="https://web.max.ru/" data-max aria-haspopup="dialog" aria-controls="max-contact" aria-label="Связаться в Макс" title="Макс">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2 12a10 10 0 1 1 5 8.7L2 22l.8-5.8A12 12 0 0 1 2 12Zm5 0c0 3 2 5.5 5 5.5s5.5-2.5 5.5-5.5S15 6.5 12 6.5 7 9 7 12Z"/></svg>
+        </a>
+      </div>
+      </div>
+      <nav class="actions" aria-label="Разделы сайта">
+        <a href="index.html">Главная</a>
+        <a href="services.html">Услуги и цены</a>
+        <a href="doctors.html">Врачи</a>
+        <a href="cases.html">Работы и акции</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <small>© Аура Дентал · Эстетическая стоматология. Сайт демонстрационный. Сведения о врачах и ценах приведены для примера.</small>
+    </div>
+  </footer>
+
+  <dialog id="max-contact" aria-labelledby="max-title">
+    <form method="dialog">
+      <button class="close" aria-label="Закрыть">×</button>
+      <h2 id="max-title">Связаться в Макс</h2>
+      <p>Скопируйте номер клиники и найдите его в контактах мессенджера.</p>
+      <strong>+7 900 000 00 00</strong>
+      <button class="btn secondary" type="button" data-copy="+79000000000">Скопировать номер</button>
+      <a class="btn" href="https://web.max.ru/">Открыть Макс</a>
+    </form>
+  </dialog>
+  <dialog data-booking aria-labelledby="booking-heading">
+    <button class="close" type="button" aria-label="Закрыть">×</button>
+    <form novalidate>
+      <h2 id="booking-heading">Запись на приём</h2>
+      <label>Как к вам обращаться<input name="patient" autocomplete="name" maxlength="80" required></label>
+      <label>Телефон<input type="tel" name="phone" autocomplete="tel" placeholder="+7 (999) 123-45-67" maxlength="24" required></label>
+      <label>Услуга<select name="service"><option value="">Нужна консультация</option></select></label>
+      <label>Врач<select name="doctor"><option value="">Любой специалист</option></select></label>
+      <p class="error" id="booking-error" role="alert"></p>
+      <small>Демонстрационная форма. Данные не отправляются в клинику.</small>
+      <button class="btn" type="submit">Проверить заявку</button>
+    </form>
+    <div class="confirmation" hidden>
+      <h2 tabindex="-1" id="booking-result">Заявка заполнена</h2>
+      <p>Проверка пройдена. Чтобы договориться о времени приёма, позвоните по номеру <a href="tel:+79000000000">+7 900 000 00 00</a>.</p>
+      <button type="button" class="btn">Закрыть</button>
+    </div>
+  </dialog>
+</body>
+</html>
