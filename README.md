@@ -59,20 +59,3 @@ Place 14 WebP files in `assets/img/`. Preserve the letter case in the filenames.
 
 While photos are unavailable, the website displays doctor initials and a gradient background. Git does not track empty folders.
 
-## Publishing on GitHub Pages
-
-1. Create a repository named `aura-dental` and upload the contents of the project folder to the `main` branch. The files `index.html` and `README.md` must be in the repository root.
-2. Open **Settings → Pages**.
-3. Under **Build and deployment**, select **Deploy from a branch**.
-4. Choose the `main` branch and the `/ (root)` folder, then click **Save**.
-5. After publication, open the address shown in the **Pages** section. Check navigation between pages and verify that the model loads correctly.
-
-[GitHub instructions for configuring a publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
-
-## Before Launching the Clinic Website
-
-- [ ] Confirm the contact details, address, and opening hours. Replace the placeholder diagram with a real map and check the messenger links.
-- [ ] Confirm the information about doctors, services, prices, promotions, and sterilization procedures with the clinic.
-- [ ] Replace sample reviews and clinical cases with materials approved for publication.
-- [ ] Connect both forms to a server-side handler and verify that submissions are received. Do not store secret keys in client-side code or in the repository.
-- [ ] Remove the demo notices after all information has been verified and appointment booking has been connected.
